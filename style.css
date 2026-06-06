@@ -1,0 +1,349 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("assets/Images/bimage.jpg");
+    height: 70vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    opacity: 0.7;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+}
+
+nav img {
+    /*logo image*/
+    color: red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+    margin-left: -700px;
+    /*to pop it out of backgroung image (opticity)*/
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+    /*to pop it out of backgroung image (opticity)*/
+}
+
+.hero {
+    font-family: "Roboto", sans-serif;
+    height: calc(100% - 100px);
+    /*get rid of line's padding*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+    /*responsiveness*/
+}
+
+.hero> :nth-child(1) {
+    font-weight: 900;
+    font-size: 48px;
+    text-align: center;
+
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.seperation {
+    height: 7px;
+    background-color: rgb(51, 49, 49);
+}
+
+.btn {
+    padding: 8px 10px;
+    font-weight: bold;
+    background-color: rgba(23, 23, 23, 0.7);
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 24px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.main input {
+    padding: 7px 101px 8px 14px;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    /*to make email input field transparent*/
+    color: white;
+    font-weight: 900;
+    border: 1px solid rgba(247, 244, 244, 0.5);
+}
+
+.btn-red-sm {
+    background-color: red;
+    padding: 8px 10px;
+    color: white;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+
+}
+
+@media screen and (max-width:1300px) {
+    .first {
+        flex-wrap: wrap;
+    }
+}
+
+.sec img {
+    position: relative;
+}
+
+.secimg img {
+    width: 300px;
+    max-width: 500px;
+    border-radius: 40px;
+    padding: 20px;
+}
+
+.questions {
+    font-size: 30px;
+    font-weight: bold;
+    padding: 50px;
+    text-align: center;
+}
+
+.first>div :first-child {
+    display: flex;
+    flex-direction: column;
+}
+
+.first>div :first-child {
+    /*text along the image's first line*/
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+.first>div :nth-child(2) {
+    /*text along the image's first line*/
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+.feq h2 {
+    text-align: center;
+    font-size: 48px;
+}
+
+.feq {
+    background-color: black;
+    color: white;
+    padding: 34px;
+    font-size: 24px;
+}
+
+.feqbox:hover {
+    background-color: rgb(73, 70, 70);
+    color: white;
+}
+
+.feqbox {
+    transition: all 0.5s ease-out;
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 24px;
+    max-width: 60vw;
+    margin: 34px auto;
+    cursor: pointer;
+    color: white;
+}
+
+footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+
+footer questions {
+    margin: 2px 30vw;
+    padding: 34px 0px;
+
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /*4 columns in footer*/
+    color: white;
+}
+
+@media screen and (max-width:1300px) {
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        /*4 columns in footer*/
+        color: white;
+    }
+}
+
+.footer a {
+    font-size: 14px;
+    color: white;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        max-width: 90vw;
+        height: 80px;
+    }
+
+    nav img {
+        width: 90px;
+    }
+
+    .hero {
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .main input {
+        width: 80%;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .btn-red {
+        font-size: 18px;
+        padding: 10px 20px;
+    }
+
+    .first {
+        flex-direction: column;
+        text-align: center;
+        max-width: 90vw;
+        gap: 20px;
+        padding: 40px 0;
+    }
+
+    .secimg img {
+        width: 100%;
+        max-width: 300px;
+        padding: 20px;
+        border-radius: 40px;
+    }
+
+    .first>div :first-child {
+        font-size: 32px;
+    }
+
+    .first>div :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .feq h2 {
+        font-size: 32px;
+    }
+
+    .feqbox {
+        max-width: 90vw;
+        font-size: 18px;
+        padding: 18px;
+    }
+
+    footer {
+        max-width: 90vw;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
